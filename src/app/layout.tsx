@@ -11,9 +11,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-    title: "BuildVerse | Modern SaaS Landing Page",
-    description:
-        "BuildVerse — a modern, fast, and aesthetic SaaS landing page built with Next.js and Tailwind CSS.",
+    title: "BuildVerse",
+    description: "BuildVerse — a modern, fast, and aesthetic SaaS product",
+    icons: {
+        icon: "/favicon.svg",
+    },
 };
 
 export default function RootLayout({

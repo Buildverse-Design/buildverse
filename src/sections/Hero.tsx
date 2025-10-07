@@ -9,8 +9,6 @@ import { motion, useAnimate } from "framer-motion";
 import { useEffect } from "react";
 import cursorImage from "@/assets/images/cursor-you.svg";
 
-
-
 export default function Hero() {
     const [leftDesignScope, leftDesignAnimate] = useAnimate();
     const [leftPointerScope, leftPointerAnimate] = useAnimate();
@@ -83,7 +81,7 @@ export default function Hero() {
                     initial={{ opacity: 0, y: 100, x: -200 }}
                     className="absolute top-96 left-56 hidden lg:block"
                 >
-                    <Pointer name="Andrea" />
+                    <Pointer name="albert" />
                 </motion.div>
 
                 <motion.div
@@ -103,12 +101,12 @@ export default function Hero() {
                     initial={{ opacity: 0, x: 275, y: 100 }}
                     className="absolute -top-4 right-80 hidden lg:block"
                 >
-                    <Pointer color="red" name="Brew" />
+                    <Pointer color="red" name="sam" />
                 </motion.div>
 
                 <div className="flex justify-center">
                     <div className="inline-flex py-1 px-3 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full text-neutral-950 font-semibold">
-                        ✨ $7.5M eed round raised
+                        ✨ $10k seed round raised
                     </div>
                 </div>
                 <h1 className="text-6xl md:text-7xl lg:text-8xl font-medium text-center mt-6 ">
