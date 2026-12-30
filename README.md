@@ -1,7 +1,7 @@
 
 # Buildverse — Website
 
-**The public website of Buildverse, a product studio from India.**
+**The public website of Buildverse.**
 
 TypeScript · Next.js · Tailwind CSS
 
@@ -25,4 +25,4 @@ Open http://localhost:3000 to view it locally.
 
 ---
 
-<sub>© Buildverse · Designed and built in India</sub>
+<sub>© Buildverse</sub>
